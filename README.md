@@ -4,6 +4,7 @@
 [![Bioc-check](https://github.com/SubhadipJana1409/MultiOmicsBridge/actions/workflows/bioc-check.yml/badge.svg)](https://github.com/SubhadipJana1409/MultiOmicsBridge/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Bioconductor devel](https://img.shields.io/badge/Bioconductor-devel-blue)](https://bioconductor.org/packages/devel/bioc/html/MultiOmicsBridge.html)
+[![GitHub Sponsors](https://img.shields.io/badge/sponsor-GitHub-pink.svg)](https://github.com/sponsors/SubhadipJana1409)
 
 ## Overview
 
@@ -300,6 +301,12 @@ The **Sankey Flow Diagram** elegantly maps the relationship between the top indi
 > Jana S (2026). MultiOmicsBridge: Integrative Multi-Omics Analysis of
 > Host Transcriptomics and Gut Microbiome Data. R package version 0.99.0.
 > https://github.com/SubhadipJana1409/MultiOmicsBridge
+
+## Supporting this work
+
+If `MultiOmicsBridge` helps your research, please consider
+[sponsoring @SubhadipJana1409](https://github.com/sponsors/SubhadipJana1409)
+to support maintenance and new features.
 
 ## License
 
