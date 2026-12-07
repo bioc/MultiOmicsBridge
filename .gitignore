@@ -7,3 +7,6 @@ MultiOmicsBridge.BiocCheck/
 .Rhistory
 .claude/
 .antigravitycli/
+
+# pkgdown site output
+docs/
